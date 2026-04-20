@@ -17,3 +17,11 @@ After deploying, open the site in Chrome/Edge → click the install icon in the 
 ## Tech Stack
 - Vanilla HTML, CSS, JavaScript
 - Progressive Web App (PWA) — offline capable
+
+---
+
+## 👤 Author
+
+**Gorick** — BSc Computing Science @ Griffith College Dublin  
+🔗 [github.com/gorickroot](https://github.com/gorickroot)  
+Building toward a career in AI/ML 🤖
